@@ -1,0 +1,44 @@
+{
+  "name": "@typifyjs/core",
+  "version": "0.0.1",
+  "description": "A lightweight, TypeScript-first HTTP framework for Node.js.",
+  "keywords": [
+    "typify",
+    "typescript",
+    "node",
+    "nodejs",
+    "http",
+    "http-server",
+    "web-framework",
+    "backend",
+    "server"
+  ],
+  "license": "MIT",
+  "author": "Imran Farooq",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "tsc -p tsconfig.json",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
