@@ -1,2 +1,1 @@
-
-export { default } from './application.js';
+export { Application, Application as default } from './application/index.js';
